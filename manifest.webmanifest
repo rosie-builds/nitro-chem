@@ -1,0 +1,19 @@
+{
+  "name": "نايترو كيم — منصة كيمياء للثانوية العامة",
+  "short_name": "نايترو كيم",
+  "description": "ستة أبواب كيمياء للثانوية العامة: شرح مرتب، مقدمات صوتية، واختبارات بدرجة فورية. نسخة تجريبية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/nitro-chem/",
+  "scope": "/nitro-chem/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f9fc",
+  "theme_color": "#2563eb",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/nitro-chem/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/nitro-chem/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/nitro-chem/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
