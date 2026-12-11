@@ -68,7 +68,11 @@ cd /tmp/serve && python3 -m http.server 8099
 WIDTHS=1440 node scripts/verify.mjs
 ```
 
+`scripts/verify-live.mjs` runs the same checks against the deployed GitHub Pages URL, plus a live click-through.
+
 Last run: 16 page audits across both widths and both languages, **0 horizontal overflow, 0 broken images, 0 console errors** on any real page (the only 404s are the deliberate not-found test and the browser's root `/favicon.ico` probe, which GitHub Pages serves at the account root rather than the project path). Catalogue filter narrows 6 chapters to 1, search for "لوشاتلييه" returns the equilibrium chapter, the quiz marks 5/5 with an explanation on every question, and the pricing toggle moves 350/700/1200 to 120/250/420 EGP.
+
+Against the live URL (1440 Arabic, 1440 English, 390 Arabic; nine routes each): **0 horizontal overflow, 0 broken images, no console errors on any real page**, the catalogue filter narrows to one chapter, the lesson opens, the quiz scores 100% on the live site, and the pricing toggle still switches 350/700/1200 to 120/250/420.
 
 ## Screenshots
 
